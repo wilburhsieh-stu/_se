@@ -1,0 +1,26 @@
+{
+  "name": "nmixx-discography-cli",
+  "version": "1.0.0",
+  "description": "NMIXX 歷年作品集命令列工具與網頁預覽套件",
+  "type": "module",
+  "bin": {
+    "nmixx": "./bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "public"
+  ],
+  "scripts": {
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public --project-name nmixx-discography"
+  },
+  "keywords": [
+    "nmixx",
+    "cli",
+    "discography"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
