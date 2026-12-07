@@ -1,5 +1,31 @@
 [
   {
+    "id": "winter special album",
+    "title": "Winter Special Album",
+    "year": 2026,
+    "date": "2026-12-07",
+    "type": "Mini Album",
+    "cover": "./covers/winter-special-album.png",
+    "concept": "冬季特別專輯，包含了AD MARE ENTWURT專輯歌曲重製版，以及Funky Glitter Christmas重製版和樂團版",
+    "spotifyId": "5AwFJxYDwYjpQuf9sCU3Da?si=j0fChbqcRBq9OkD2fDev4A",
+    "theme": {
+      "cardBg": "linear-gradient(135deg, rgba(16, 18, 22, 0.94), rgba(28, 38, 32, 0.9))",
+      "pageBg": "linear-gradient(-45deg, #090a0d, #1c2226, #1b3326, #4a1c24)",
+      "accent": "#e5c158",
+      "text": "#f8fafc",
+      "muted": "#cbd5e1",
+      "border": "rgba(229, 193, 88, 0.4)"
+    },
+    "tracks": [
+      { "name": "O.O-Reboot Ver.", "isTitle": false, "mv": "" },
+      { "name": "TANK-Reboot Ver.", "isTitle": false },
+      { "name": "DICE-Reboot Ver.", "isTitle": false },
+      { "name": "COOL (Your rainbow)-Reboot Ver.", "isTitle": false },
+      { "name": "Funky Glitter Christmas-Reboot Ver", "isTitle": false },
+      { "name": "Funky Glitter Christmas-Band Ver.", "isTitle": false }
+    ]
+  },
+  {
     "id": "strange-muse",
     "title": "Strange Muse",
     "year": 2026,
